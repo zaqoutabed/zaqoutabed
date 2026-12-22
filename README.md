@@ -1,103 +1,79 @@
-<!--
-**zaqoutabed/zaqoutabed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h2 align="center">Hi there 👋, I'm Abdallah!</h2>
 
-Here are some ideas to get you started:
+<p align="center">
+  Senior Software Engineer from Gaza, Palestine, with 7+ years of experience in <b>ERPNext and Frappé</b>.<br>
+  I build business systems, and the AI agents and MCP servers that automate them.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="https://www.linkedin.com/in/abdallahzaqout0"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="https://www.facebook.com/abdallahzaqout0/"><img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
+  <a href="https://twitter.com/abdallahzaqout0"><img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge" alt="Twitter"></a>
+</p>
 
-<hr>
-<h2 align="center">Hi there 👋, I'm Abdullah!</h2>
-<p align="center">Motivated full-stack engineer who has experience building and scaling web applications and services in various domains.</p>
-<p align="center">I'm passionate about open source contributions, working in high impact environments with frequent deployments, and helping development teams to growing and build great products.</p>
-<div id="badges" align="center">
-  <a href="https://www.linkedin.com/in/abdallahzaqout0" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>
-  <a href="https://www.facebook.com/abdallahzaqout0/" target="_blank">
-    <img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook Badge"/>
-  </a>
-  <a href="https://twitter.com/abdallahzaqout0" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter Badge"/>
-  </a>
-</div>
+## What I work on
 
-<hr>
+- **AI for ERP:** agents and custom MCP (Model Context Protocol) servers that automate ERP processes and let people query inventory, CRM and financial reports in plain language.
+- **ERPNext and Frappé:** custom CRM, HR, retail, accounting and inventory modules, with workflows and permissions shaped to each business.
+- **APIs and integrations:** REST APIs and webhooks for mobile apps, dashboards and services such as WATI, Firebase and Meta.
+- **Web apps:** SaaS and monitoring dashboards with React and Vue.
+
+I'm a Software Engineer at **Projecx**, and work with **Hasafh** on contract.
+
+## Open source
+
+I contribute to the Frappé ecosystem, with [merged pull requests](https://github.com/search?q=org%3Afrappe+author%3Azaqoutabed+is%3Amerged&type=pullrequests) across six of its projects.
+
+| Project | Highlights |
+| --- | --- |
+| [Frappé Books](https://github.com/frappe/books/pulls?q=is%3Apr+is%3Amerged+author%3Azaqoutabed) | [Right-to-left language support](https://github.com/frappe/books/pull/521), [tax calculation fixes](https://github.com/frappe/books/pull/660), [price list improvements](https://github.com/frappe/books/pull/656) |
+| [Frappé Framework](https://github.com/frappe/frappe/pulls?q=is%3Apr+is%3Amerged+author%3Azaqoutabed) | [Chart data export](https://github.com/frappe/frappe/pull/32676), [public attachments by default](https://github.com/frappe/frappe/pull/27942), [pick all columns](https://github.com/frappe/frappe/pull/19236) |
+| [ERPNext](https://github.com/frappe/erpnext/pulls?q=is%3Apr+is%3Amerged+author%3Azaqoutabed) | [Point of sale stock check fix](https://github.com/frappe/erpnext/pull/27581) |
+
+## Languages and tools
+
+<p align="center">
+  <img src="./imgs/frappe.png" alt="Frappé" title="Frappé" height="40">&nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./imgs/erpnext.png" alt="ERPNext" title="ERPNext" height="40">
+</p>
+
+<p align="center">
+  <img src="./imgs/python.svg" alt="Python" title="Python" height="40">&nbsp;&nbsp;
+  <img src="./imgs/javascript.svg" alt="JavaScript" title="JavaScript" height="40">&nbsp;&nbsp;
+  <img src="./imgs/typescript.svg" alt="TypeScript" title="TypeScript" height="40">&nbsp;&nbsp;
+  <img src="./imgs/html5.svg" alt="HTML5" title="HTML5" height="40">&nbsp;&nbsp;
+  <img src="./imgs/css3.svg" alt="CSS3" title="CSS3" height="40">&nbsp;&nbsp;
+  <img src="./imgs/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" height="40">&nbsp;&nbsp;
+  <img src="./imgs/bootstrap.svg" alt="Bootstrap" title="Bootstrap" height="40">&nbsp;&nbsp;
+</p>
+
+<p align="center">
+  <img src="./imgs/nodejs.svg" alt="Node.js" title="Node.js" height="40">&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/express-dark.svg"><img src="./imgs/express.svg" alt="Express.js" title="Express.js" height="40"></picture>&nbsp;&nbsp;
+  <img src="./imgs/react.svg" alt="React" title="React" height="40">&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/nextjs-dark.svg"><img src="./imgs/nextjs.svg" alt="Next.js" title="Next.js" height="40"></picture>&nbsp;&nbsp;
+  <img src="./imgs/vuejs.svg" alt="Vue.js" title="Vue.js" height="40">&nbsp;&nbsp;
+  <img src="./imgs/electron.svg" alt="Electron" title="Electron" height="40">&nbsp;&nbsp;
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/amazonwebservices-dark.svg"><img src="./imgs/amazonwebservices.svg" alt="AWS" title="AWS" height="40"></picture>&nbsp;&nbsp;
+  <img src="./imgs/docker.svg" alt="Docker" title="Docker" height="40">&nbsp;&nbsp;
+  <img src="./imgs/linux.svg" alt="Linux" title="Linux" height="40">&nbsp;&nbsp;
+  <img src="./imgs/nginx.svg" alt="Nginx" title="Nginx" height="40">&nbsp;&nbsp;
+  <img src="./imgs/redis.svg" alt="Redis" title="Redis" height="40">&nbsp;&nbsp;
+  <img src="./imgs/mysql.svg" alt="MySQL" title="MySQL" height="40">&nbsp;&nbsp;
+  <img src="./imgs/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="40">&nbsp;&nbsp;
+  <img src="./imgs/git.svg" alt="Git" title="Git" height="40">&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/github-dark.svg"><img src="./imgs/github.svg" alt="GitHub" title="GitHub" height="40"></picture>&nbsp;&nbsp;
+</p>
+
 <br>
-<!--
-<a href="https://blog.codewithshin.com/" target="blank">Blog: <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/medium.svg" alt="Medium" height="30" width="40" /></a> <a href="https://twitter.com/zaqoutabed" target="blank">Twitter: <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg" alt="Medium" height="30" width="40" /></a>
 
-<h2>🏆 Github Profile Trophy</h2>
-<div align="center">
-    <img width="90%" src="https://github-profile-trophy.vercel.app/?username=zaqoutabed&column=9&theme=gruvbox&no-frame=true"/>
-</div>
--->
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=zaqoutabed&theme=highcontrast&include_all_commits=true" alt="my github stats" width="45%"/>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaqoutabed&langs_count=8&layout=compact&theme=highcontrast&include_all_commits=true" width="45%" />
-</div>
-<br>
-<div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=zaqoutabed&theme=neon-palenight&hide_border=true" alt="my github stats" width="90%"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaqoutabed&langs_count=8&layout=compact&theme=transparent" alt="Most used languages across my GitHub repositories">
+</p>
 
-<!--
-<div align="center">
-    <img src="https://github.com/punitkmryh/punitkmryh/blob/master/wave.svg" width="90%"/>
-</div>
-
-
-![Abdullah's GitHub stats](https://github-readme-stats.vercel.app/api?username=zaqoutabed&show_icons=true&theme=tokyonight)
-
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=zaqoutabed&layout=compact)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=zaqoutabed&theme=neon-palenight&hide_border=true)
--->
-<hr>
-<h2 align="center">Languages and Tools</h2>
-
-<!--
-## My Repos
-[![vennfig](https://github-readme-stats.vercel.app/api/pin/?username=zaqoutabed&repo=zaqoutabed&show_owner=true)](https://github.com/zaqoutabed/zaqoutabed)
-
-[![statsfig](https://github-readme-stats.vercel.app/api/pin/?username=zaqoutabed&repo=gitstart&show_owner=true)](https://github.com/zaqoutabed/gitstart)
-
-[![Covid 19 Stats](https://github-readme-stats.vercel.app/api/pin/?username=zaqoutabed&repo=backpack_install&show_owner=true)](https://github.com/zaqoutabed/backpack_install)
--->
-<div align="center">
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/python.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/javascript.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/html.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/css3.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/bootstrap.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/sass.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/Jquery.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/react.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/redux.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/vue.png"/>
-</div>
-<br>
-<div align="center">
-    <img height="50" width="150" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/frappe.png"/>&nbsp;
-    <img height="50" width="150" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/erpnext.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/django.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/linux.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/git.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/github.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/aws.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/docker.png"/>&nbsp;
-    <img height="50" width="50" src="https://github.com/zaqoutabed/zaqoutabed/blob/main/imgs/mysql.png"/>
-</div>
-<br><br>
-
-<hr>
-
-![](https://komarev.com/ghpvc/?username=zaqoutabed)
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=zaqoutabed" alt="Profile views">
+</p>
