@@ -78,12 +78,15 @@ I contribute to the Frappé ecosystem, with [merged pull requests](https://githu
   <img src="./imgs/meta.svg" alt="Meta" title="Meta" width="64" height="64">
 </p>
 
-<br>
+## Most used languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaqoutabed&langs_count=8&layout=compact&theme=transparent" alt="Most used languages across my GitHub repositories">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=zaqoutabed&langs_count=6&card_width=840&hide_title=true&hide_border=true&bg_color=00000000&text_color=e6edf3">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaqoutabed&langs_count=6&card_width=840&hide_title=true&hide_border=true&bg_color=00000000&text_color=1f2328" alt="Most used languages across my GitHub repositories" width="100%">
+  </picture>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=zaqoutabed" alt="Profile views">
+  <img src="https://komarev.com/ghpvc/?username=zaqoutabed&style=for-the-badge&color=0969da&label=Profile+views" alt="Profile views">
 </p>
