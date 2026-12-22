@@ -6,9 +6,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abdallahzaqout0"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="https://www.facebook.com/abdallahzaqout0/"><img src="https://img.shields.io/badge/Facebook-blue?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"></a>
-  <a href="https://twitter.com/abdallahzaqout0"><img src="https://img.shields.io/badge/Twitter-blue?style=for-the-badge" alt="Twitter"></a>
+  <a href="https://www.linkedin.com/in/abdallahzaqout0"><img src="./imgs/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="40" height="40"></a>
+  <a href="https://x.com/abdallahzaqout0"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/x-dark.svg"><img src="./imgs/x.svg" alt="X" title="X" width="40" height="40"></picture></a>
+  <a href="https://www.facebook.com/abdallahzaqout0/"><img src="./imgs/facebook.svg" alt="Facebook" title="Facebook" width="40" height="40"></a>
 </p>
 
 ## What I work on
@@ -33,39 +33,40 @@ I contribute to the Frappé ecosystem, with [merged pull requests](https://githu
 ## Languages and tools
 
 <p align="center">
-  <img src="./imgs/frappe.png" alt="Frappé" title="Frappé" height="40">&nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="./imgs/erpnext.png" alt="ERPNext" title="ERPNext" height="40">
+  <img src="./imgs/frappe.svg" alt="Frappé Framework" title="Frappé Framework" width="48" height="48">
+  <img src="./imgs/erpnext.svg" alt="ERPNext" title="ERPNext" width="48" height="48">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/mcp-dark.svg"><img src="./imgs/mcp.svg" alt="Model Context Protocol" title="Model Context Protocol" width="48" height="48"></picture>
 </p>
 
 <p align="center">
-  <img src="./imgs/python.svg" alt="Python" title="Python" height="40">&nbsp;&nbsp;
-  <img src="./imgs/javascript.svg" alt="JavaScript" title="JavaScript" height="40">&nbsp;&nbsp;
-  <img src="./imgs/typescript.svg" alt="TypeScript" title="TypeScript" height="40">&nbsp;&nbsp;
-  <img src="./imgs/html5.svg" alt="HTML5" title="HTML5" height="40">&nbsp;&nbsp;
-  <img src="./imgs/css3.svg" alt="CSS3" title="CSS3" height="40">&nbsp;&nbsp;
-  <img src="./imgs/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" height="40">&nbsp;&nbsp;
-  <img src="./imgs/bootstrap.svg" alt="Bootstrap" title="Bootstrap" height="40">&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/python-dark.svg"><img src="./imgs/python.svg" alt="Python" title="Python" width="48" height="48"></picture>
+  <img src="./imgs/javascript.svg" alt="JavaScript" title="JavaScript" width="48" height="48">
+  <img src="./imgs/typescript.svg" alt="TypeScript" title="TypeScript" width="48" height="48">
+  <img src="./imgs/html.svg" alt="HTML5" title="HTML5" width="48" height="48">
+  <img src="./imgs/css.svg" alt="CSS" title="CSS" width="48" height="48">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/tailwindcss-dark.svg"><img src="./imgs/tailwindcss.svg" alt="Tailwind CSS" title="Tailwind CSS" width="48" height="48"></picture>
+  <img src="./imgs/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="48" height="48">
 </p>
 
 <p align="center">
-  <img src="./imgs/nodejs.svg" alt="Node.js" title="Node.js" height="40">&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/express-dark.svg"><img src="./imgs/express.svg" alt="Express.js" title="Express.js" height="40"></picture>&nbsp;&nbsp;
-  <img src="./imgs/react.svg" alt="React" title="React" height="40">&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/nextjs-dark.svg"><img src="./imgs/nextjs.svg" alt="Next.js" title="Next.js" height="40"></picture>&nbsp;&nbsp;
-  <img src="./imgs/vuejs.svg" alt="Vue.js" title="Vue.js" height="40">&nbsp;&nbsp;
-  <img src="./imgs/electron.svg" alt="Electron" title="Electron" height="40">&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/nodejs-dark.svg"><img src="./imgs/nodejs.svg" alt="Node.js" title="Node.js" width="48" height="48"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/expressjs-dark.svg"><img src="./imgs/expressjs.svg" alt="Express.js" title="Express.js" width="48" height="48"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/react-dark.svg"><img src="./imgs/react.svg" alt="React" title="React" width="48" height="48"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/nextjs-dark.svg"><img src="./imgs/nextjs.svg" alt="Next.js" title="Next.js" width="48" height="48"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/vuejs-dark.svg"><img src="./imgs/vuejs.svg" alt="Vue.js" title="Vue.js" width="48" height="48"></picture>
+  <img src="./imgs/electron.svg" alt="Electron" title="Electron" width="48" height="48">
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/amazonwebservices-dark.svg"><img src="./imgs/amazonwebservices.svg" alt="AWS" title="AWS" height="40"></picture>&nbsp;&nbsp;
-  <img src="./imgs/docker.svg" alt="Docker" title="Docker" height="40">&nbsp;&nbsp;
-  <img src="./imgs/linux.svg" alt="Linux" title="Linux" height="40">&nbsp;&nbsp;
-  <img src="./imgs/nginx.svg" alt="Nginx" title="Nginx" height="40">&nbsp;&nbsp;
-  <img src="./imgs/redis.svg" alt="Redis" title="Redis" height="40">&nbsp;&nbsp;
-  <img src="./imgs/mysql.svg" alt="MySQL" title="MySQL" height="40">&nbsp;&nbsp;
-  <img src="./imgs/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" height="40">&nbsp;&nbsp;
-  <img src="./imgs/git.svg" alt="Git" title="Git" height="40">&nbsp;&nbsp;
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/github-dark.svg"><img src="./imgs/github.svg" alt="GitHub" title="GitHub" height="40"></picture>&nbsp;&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/aws-dark.svg"><img src="./imgs/aws.svg" alt="AWS" title="AWS" width="48" height="48"></picture>
+  <img src="./imgs/docker.svg" alt="Docker" title="Docker" width="48" height="48">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/linux-dark.svg"><img src="./imgs/linux.svg" alt="Linux" title="Linux" width="48" height="48"></picture>
+  <img src="./imgs/nginx.svg" alt="Nginx" title="Nginx" width="48" height="48">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/redis-dark.svg"><img src="./imgs/redis.svg" alt="Redis" title="Redis" width="48" height="48"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/mysql-dark.svg"><img src="./imgs/mysql.svg" alt="MySQL" title="MySQL" width="48" height="48"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/postgresql-dark.svg"><img src="./imgs/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="48" height="48"></picture>
+  <img src="./imgs/git.svg" alt="Git" title="Git" width="48" height="48">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/github-dark.svg"><img src="./imgs/github.svg" alt="GitHub" title="GitHub" width="48" height="48"></picture>
 </p>
 
 <br>
