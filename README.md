@@ -11,8 +11,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/abdallahzaqout0"><img src="./imgs/linkedin.svg" alt="LinkedIn" title="LinkedIn" width="48" height="48"></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://x.com/abdallahzaqout0"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/x-dark.svg"><img src="./imgs/x.svg" alt="X" title="X" width="48" height="48"></picture></a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.facebook.com/abdallahzaqout0/"><img src="./imgs/facebook.svg" alt="Facebook" title="Facebook" width="48" height="48"></a>
+  <a href="https://x.com/abdallahzaqout0"><picture><source media="(prefers-color-scheme: dark)" srcset="./imgs/x-dark.svg"><img src="./imgs/x.svg" alt="X" title="X" width="48" height="48"></picture></a>
 </p>
 
 ## What I work on
