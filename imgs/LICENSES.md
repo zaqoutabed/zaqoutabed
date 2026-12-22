@@ -1,9 +1,8 @@
-# Icon sources
+# Logo sources
 
-- Tool and LinkedIn icons: [Skill Icons](https://github.com/tandpfun/skill-icons), MIT, Copyright (c) 2021 tandpfun
-- `css.svg`: based on [Devicon](https://github.com/devicons/devicon), MIT, Copyright (c) 2015 konpa
-- `mcp*.svg`, `x*.svg`: based on [Simple Icons](https://github.com/simple-icons/simple-icons), CC0
-- `facebook.svg`: based on [Bootstrap Icons](https://github.com/twbs/icons), MIT, Copyright (c) 2019-2024 The Bootstrap Authors
 - `frappe.svg`, `erpnext.svg`: official logos from the [Frappe](https://github.com/frappe/frappe) and [ERPNext](https://github.com/frappe/erpnext) repositories
+- `mcp`, `tailwindcss`, `nodejs`, `express`, `nextjs`, `redis`, `docker`, `github`, `x`: [Simple Icons](https://github.com/simple-icons/simple-icons) 16.41.0, CC0
+- `html.svg`: [Devicon](https://github.com/devicons/devicon), MIT, Copyright (c) 2015 konpa
+- All other logos: [SVG Logos](https://github.com/gilbarbara/logos) via `@iconify-json/logos` 1.2.21, CC0
 
-Logos are trademarks of their respective owners.
+`-dark` files are recolored for GitHub's dark theme. Logos are trademarks of their respective owners.
